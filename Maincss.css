@@ -30,3 +30,11 @@ fieldset {
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
     position: relative;
 }
+legend {
+    background: #6c63ff;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
