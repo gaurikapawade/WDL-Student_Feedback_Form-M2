@@ -74,3 +74,13 @@ button {
     cursor: pointer;
     font-weight: bold;
 }
+footer {
+    margin-top: 10px;
+    background: linear-gradient(to right, #3b2f63, #6c63ff);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+footer p {
+  color: white;
+}
