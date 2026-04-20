@@ -17,3 +17,7 @@ p {
     text-align: center;
     color: #555;
 }
+form {
+    width: 75%;
+    margin: auto;
+}
