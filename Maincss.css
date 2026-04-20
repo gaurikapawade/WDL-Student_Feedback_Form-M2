@@ -21,3 +21,12 @@ form {
     width: 75%;
     margin: auto;
 }
+fieldset {
+    border: none;
+    margin: 25px 0;
+    padding: 25px;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
