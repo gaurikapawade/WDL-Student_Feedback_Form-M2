@@ -84,3 +84,15 @@ footer {
 footer p {
   color: white;
 }
+select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    background-color: #fafafa;
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
