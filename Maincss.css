@@ -56,3 +56,7 @@ textarea {
     background-color: #fafafa;
     transition: 0.3s;
 }
+input[type="range"] {
+    width: 100%;
+    margin: 10px 0;
+}
