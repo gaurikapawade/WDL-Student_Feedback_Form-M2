@@ -96,3 +96,12 @@ select {
     cursor: pointer;
     transition: 0.3s;
 }
+select:hover {
+    border-color: #6c63ff;
+    background-color: #f3f0ff;
+}
+select:focus {
+    outline: none;
+    border-color: #6c63ff;
+    box-shadow: 0 0 6px rgba(108, 99, 255, 0.4);
+}
